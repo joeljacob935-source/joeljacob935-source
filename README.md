@@ -58,7 +58,7 @@ Made for a college hackathon. Clubs post their own events, and if two of them bo
 <tr>
 <td width="50%" valign="top">
 
-<p><a href="https://github.com/joeljacob935-source/echo-navigator"><img src="images/echo-navigator-run.gif" width="100%" alt="The robot at a competition, turning to find its position and then driving to the target"></a></p>
+<p><a href="https://github.com/joeljacob935-source/echo-navigator"><img src="images/echo-navigator.gif" width="100%" alt="A robot spinning to find the walls with sonar, then driving to a target"></a></p>
 
 **[Echo Navigator](https://github.com/joeljacob935-source/echo-navigator)** · a robot that finds its way by sound<br>
 <img src="images/tag-public-code.svg" alt="Public code"> <img src="images/tag-team-project.svg" alt="Team project">
