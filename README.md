@@ -55,6 +55,32 @@ Made for a college hackathon. Clubs post their own events, and if two of them bo
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+<p><a href="https://github.com/joeljacob935-source/echo-navigator"><img src="images/echo-navigator.gif" width="100%" alt="A robot spinning to find the walls with sonar, then driving to a target"></a></p>
+
+**[Echo Navigator](https://github.com/joeljacob935-source/echo-navigator)** · a robot that finds its way by sound<br>
+<img src="images/tag-public-code.svg" alt="Public code"> <img src="images/tag-team-project.svg" alt="Team project">
+
+Put it down anywhere in the start area and it works out where it is, drives to a target it can't see, drops an item and follows a line to the end.
+
+`C++` `Raspberry Pi Pico` `Arduino`
+
+</td>
+<td width="50%" valign="top">
+
+<p><a href="https://github.com/joeljacob935-source/student-performance-classification"><img src="images/student-classification.gif" width="100%" alt="119 students as dots: 33 failed and the decision tree found 3 of them"></a></p>
+
+**[Student Performance Classification](https://github.com/joeljacob935-source/student-performance-classification)** · can a model tell who will pass?<br>
+<img src="images/tag-public-code.svg" alt="Public code">
+
+Tests whether knowing about a student's activities improves the prediction. It didn't, and the page explains why a good-looking score can hide that.
+
+`Python` `scikit-learn` `pandas`
+
+</td>
+</tr>
 </table>
 
 I'm looking for a summer 2027 internship in software, product or design. Find me on [LinkedIn](https://www.linkedin.com/in/935-joel-jacob).
