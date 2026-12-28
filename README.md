@@ -6,9 +6,9 @@ I study Computer Science & AI at Plaksha University in India. I like designing t
 <tr>
 <td width="50%" valign="top">
 
-<p><img src="images/bearing.gif" width="100%" alt="A pixel-art pirate ship at sunrise, midday, sunset and night"></p>
+<p><a href="https://bearingkkk.netlify.app"><img src="images/bearing.gif" width="100%" alt="A pixel-art pirate ship at sunrise, midday, sunset and night"></a></p>
 
-**Bearing** · a daily trivia game at sea<br>
+**[Bearing](https://bearingkkk.netlify.app)** · a daily trivia game at sea<br>
 <img src="images/tag-game.svg" alt="Game">
 
 The sky and water follow your own clock, so it's sunset in the game when it's sunset outside. In development, so the code is private for now.
@@ -18,9 +18,9 @@ The sky and water follow your own clock, so it's sunset in the game when it's su
 </td>
 <td width="50%" valign="top">
 
-<p><img src="images/nepal-website.gif" width="100%" alt="A map of Nepal where clicking a province shows its numbers"></p>
+<p><a href="https://beershebasewasamiti.bss-webtech.workers.dev"><img src="images/nepal-website.gif" width="100%" alt="A map of Nepal where clicking a province shows its numbers"></a></p>
 
-**BSS** · a website for an NGO in Nepal<br>
+**[BSS](https://beershebasewasamiti.bss-webtech.workers.dev)** · a website for an NGO in Nepal<br>
 <img src="images/tag-website.svg" alt="Website">
 
 Six pages, designed and built for a group that supports children, women and families. Click a province to see what life is like there.
