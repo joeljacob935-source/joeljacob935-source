@@ -1,21 +1,60 @@
 # Hi, I'm Joel
 
-I study Computer Science & AI at Plaksha University in India, and I like designing products as much as building them.
+I study Computer Science & AI at Plaksha University in India. I like designing things as much as building them, so I usually do both.
 
-## What I'm working on
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Project | What it is | Built with |
-|---|---|---|
-| **Habby** | An iOS-first app that helps people get through a craving without giving in. I'm designing and building it on my own, with 35+ screens so far. | React Native, TypeScript, Supabase |
-| **MusiGlove** | A glove that lets you play an instrument on any surface. I'm working on the hardware, firmware and software. | ESP32, C++, Bluetooth MIDI |
-| **Bearing** | A daily trivia and sailing game in pixel art. | TypeScript, Vite, Playwright |
+<p><img src="images/bearing.gif" width="100%" alt="A pixel-art pirate ship at sunrise, midday, sunset and night"></p>
 
-These aren't released yet, so their code is private. I'm happy to walk you through any of them.
+**Bearing** · a daily trivia game at sea<br>
+<img src="images/tag-game.svg" alt="Game">
 
-## Code you can read
+The sky and water follow your own clock, so it's sunset in the game when it's sunset outside. In development, so the code is private for now.
 
-**[typo-search](https://github.com/joeljacob935-source/typo-search)**: a fast search that still finds the right answer when you make a typo. It's a smaller version of the one in Bearing.
+`TypeScript` `Vite` `Vitest` `Playwright`
 
-## Get in touch
+</td>
+<td width="50%" valign="top">
 
-[LinkedIn](https://www.linkedin.com/in/935-joel-jacob)
+<p><img src="images/nepal-website.gif" width="100%" alt="A map of Nepal where clicking a province shows its numbers"></p>
+
+**BSS** · a website for an NGO in Nepal<br>
+<img src="images/tag-website.svg" alt="Website">
+
+Six pages, designed and built for a group that supports children, women and families. Click a province to see what life is like there.
+
+`React` `TypeScript` `Tailwind CSS`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<p><a href="https://github.com/joeljacob935-source/typo-search"><img src="images/typo-search.gif" width="100%" alt="Typing misspelled fruit names and getting the right fruit back"></a></p>
+
+**[Typo search](https://github.com/joeljacob935-source/typo-search)** · finds it even when you misspell it<br>
+<img src="images/tag-public-code.svg" alt="Public code">
+
+Looks for an exact match first, then for the closest spelling. It's a smaller version of the search in Bearing.
+
+`TypeScript` `Vitest`
+
+</td>
+<td width="50%" valign="top">
+
+<p><img src="images/campus-app.png" width="100%" alt="A poster of the campus app: polls, live scores, announcements, lost and found, and a calendar"></p>
+
+**Campus Culture** · clubs, events and scores in one app<br>
+<img src="images/tag-prototype.svg" alt="Prototype"> <img src="images/tag-team.svg" alt="Team of six">
+
+Made for a college hackathon. Clubs post their own events, and if two of them book the same venue, the app warns them.
+
+`JavaScript` `HTML` `CSS`
+
+</td>
+</tr>
+</table>
+
+I'm looking for a summer 2027 internship in software, product or design. Find me on [LinkedIn](https://www.linkedin.com/in/935-joel-jacob).
