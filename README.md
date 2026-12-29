@@ -18,14 +18,14 @@ The sky and water follow your own clock, so it's sunset in the game when it's su
 </td>
 <td width="50%" valign="top">
 
-<p><a href="https://beershebasewasamiti.bss-webtech.workers.dev"><img src="images/nepal-website.gif" width="100%" alt="A map of Nepal where clicking a province shows its numbers"></a></p>
+<p><a href="https://github.com/joeljacob935-source/musiglove-imu"><img src="images/musiglove.gif" width="100%" alt="A simulated 3D arm playing a small piano"></a></p>
 
-**[BSS](https://beershebasewasamiti.bss-webtech.workers.dev)** · a website for an NGO in Nepal<br>
-<img src="images/tag-website.svg" alt="Website">
+**[MusiGlove](https://github.com/joeljacob935-source/musiglove-imu)** · a glove for playing music on any surface<br>
+<img src="images/tag-prototype.svg" alt="Prototype"> <img src="images/tag-public-code.svg" alt="Public code">
 
-Six pages, designed and built for a group that supports children, women and families. Click a province to see what life is like there.
+Three motion sensors on the arm work out where the fingertip is. The code shows the maths, the drift that makes it miss a key, and how much I could fix. The clip is a simulation.
 
-`React` `TypeScript` `Tailwind CSS`
+`C++` `ESP32` `JavaScript` `Python`
 
 </td>
 </tr>
@@ -44,14 +44,14 @@ Looks for an exact match first, then for the closest spelling. It's a smaller ve
 </td>
 <td width="50%" valign="top">
 
-<p><img src="images/campus-app.png" width="100%" alt="A poster of the campus app: polls, live scores, announcements, lost and found, and a calendar"></p>
+<p><a href="https://beershebasewasamiti.bss-webtech.workers.dev"><img src="images/nepal-website.gif" width="100%" alt="A map of Nepal where clicking a province shows its numbers"></a></p>
 
-**Campus Culture** · clubs, events and scores in one app<br>
-<img src="images/tag-prototype.svg" alt="Prototype"> <img src="images/tag-team.svg" alt="Team of six">
+**[BSS](https://beershebasewasamiti.bss-webtech.workers.dev)** · a website for an NGO in Nepal<br>
+<img src="images/tag-website.svg" alt="Website">
 
-Made for a college hackathon. Clubs post their own events, and if two of them book the same venue, the app warns them.
+Six pages, designed and built for a group that supports children, women and families. Click a province to see what life is like there.
 
-`JavaScript` `HTML` `CSS`
+`React` `TypeScript` `Tailwind CSS`
 
 </td>
 </tr>
