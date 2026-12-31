@@ -44,14 +44,14 @@ Looks for an exact match first, then for the closest spelling. It's a smaller ve
 </td>
 <td width="50%" valign="top">
 
-<p><a href="https://beershebasewasamiti.bss-webtech.workers.dev"><img src="images/nepal-website.gif" width="100%" alt="A map of Nepal where clicking a province shows its numbers"></a></p>
+<p><a href="https://github.com/joeljacob935-source/digit-svm"><img src="images/handwriting-svm.gif" width="100%" alt="Drawing a 3, an 8 and an M while the computer guesses each one"></a></p>
 
-**[BSS](https://beershebasewasamiti.bss-webtech.workers.dev)** · a website for an NGO in Nepal<br>
-<img src="images/tag-website.svg" alt="Website">
+**[Handwriting SVM](https://github.com/joeljacob935-source/digit-svm)** · reads the digit or letter you draw<br>
+<img src="images/tag-public-code.svg" alt="Public code">
 
-Six pages, designed and built for a group that supports children, women and families. Click a province to see what life is like there.
+A support vector machine built from scratch, without a machine learning library. It gets 96.4% of test digits and 86.4% of letters right.
 
-`React` `TypeScript` `Tailwind CSS`
+`Python` `NumPy` `JavaScript`
 
 </td>
 </tr>
